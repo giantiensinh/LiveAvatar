@@ -39,8 +39,14 @@ Thumbs.db
 # Test coverage
 coverage/
 
+# Avatar model files (personal/private)
+*.mavatar
+
 # Playwright snapshots/logs (non-essential)
 .playwright-mcp/
 
 # Kiro internal specs (optional — remove if you want to track them)
 # .kiro/
+
+# Avatar model files (private)
+*.mavatar
