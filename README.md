@@ -4,6 +4,8 @@
 
 ---
 
+![LiveAvatar Desktop Screenshot](docs/screenshot.png)
+
 ## English
 
 A desktop VTuber live software built with Electron + React + TypeScript. Display your `.mavatar` character as a customizable corner overlay while streaming or recording.
