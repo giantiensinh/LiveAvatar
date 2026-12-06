@@ -9,6 +9,7 @@
 ## English
 
 A desktop VTuber live software built with Electron + React + TypeScript. Display your `.mavatar` character as a customizable corner overlay while streaming or recording.
+> *Yuki* is an original character created by me using [mesh-avatar-studio] by shinshin86. LiveAvatar is a desktop player to bring her to life.
 
 ### Features
 
